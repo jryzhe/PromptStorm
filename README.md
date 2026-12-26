@@ -1,5 +1,9 @@
 # PromptStorm CLI
 
+> **Early prototype (June 2026).** PromptStorm was an early experiment in having AI models work with and challenge each other. It is kept here as a record of that idea and is not actively maintained.
+>
+> **早期原型（2026 年 6 月）**：這是讓 AI 互相討論、互相檢驗的早期實驗，保留作為紀錄，目前沒有持續維護。
+
 PromptStorm lets you steer terminal sessions between two AI participants through Vercel AI Gateway. It supports debates, collaborative discussions, and character dialogue.
 
 ## Features
